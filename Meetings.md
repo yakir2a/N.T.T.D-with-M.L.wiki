@@ -1,5 +1,5 @@
 ### Summarize of meeting by date
-# **25\10\18 -** Initial requirements
+# [[25\10\18 - Initial requirements]]
 * API server.
 * Visual admin elements and visual user elements.
 * Required data from the user.
