@@ -1,8 +1,9 @@
 ### Summarize of meeting by date
-# [[25\10\18 - Initial requirements]]
-* API server.
-* Visual admin elements and visual user elements.
-* Required data from the user.
-* Initial admin and user permissions planing.
-* Initial discussion of the payment system/plane. 
+# [[11\11\18 - Initial discussion]]
+* How current system works.
+* Which learning path. 
+* Where to get training data set.
+* How to define the data parameters.
+* Looking up similar Platforms.
+* 
 
