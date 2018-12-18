@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Meetings]]
-    * [25\10\18 Initial requirements](https://github.com/yakir2a/FITS/wiki/25%5C10%5C18---Initial-requirements)
+    * [11\11\18 Initial discussion](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/11%5C11%5C18---Initial-discussion)
