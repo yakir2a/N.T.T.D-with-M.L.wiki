@@ -1,9 +1,6 @@
-### Summarize of meeting by date
-# [[11\11\18 - Initial discussion]]
-* How current system works.
-* Which learning path. 
-* Where to get training data set.
-* How to define the data parameters.
-* Looking up similar Platforms.
-* 
+### Summarize of meeting with our industrial handler by date
+# 11\11\18 - Initial discussion
+* Introduction: how current system works.
+* Starting questions & challenges.
+* acquiring data set.
 
