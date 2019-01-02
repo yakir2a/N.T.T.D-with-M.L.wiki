@@ -1,52 +1,17 @@
-## _**1. server side**_
-* User registration:
-    * Facebook.
-    * Google.
-    * Through website/game.
-* Database server requirement
-   * in following meeting look into what usage to expect.
-## _**2. API server**_
-briefly explained the purpose of API server as a "middle man" between the database server and client side
+## _**Introduction: how current system works**_
+* Today, the company in the private sector has a product that can be integrated into a router or as a buffer between the router and the computer.
+* This product detects threats and attacks on network traffic by searching for specific patterns that were build by previous knowledge.
+* The goal is to develop a prototype that will improve the security mechanisms and anticipate the attacks using machine learning.
+* The machine will scan the network traffic in real time, and will be able to identify independently the deviations that indicate an attack.
+* Once the concept of the prototype works as required, the company will convert it into a form in which it can be embedded in a specific hardware component.
 
-## _**3. visual look of admin/private user elements**_
-### **Admin**
-* Pages:
-   * User management:
-      * edit user personal information.
-      * view user data and statistic's.
-      * remove\freeze user.
-      * enable to add data field for users in the future.
-   * Periodical Report that includes:
-      * number of new users/quit users.
-      * cross compering of users who quit by there disability.
-      * cross compering users who quit and there total play time divide in time category(under 3 hours, 3-9 hours, etc).
-      * number of new user by type and level of game.
-      * the amount of quit users according to their progress during the course of their activity.
-      * number of new and total inactive users.
-      *	median number of game hours of all users.
-      * cross compering users age and playtime.
-   * Statistic:
-      * exported to csv format.
-      * follow-up statistics on the user's progress in the game.
-      * general statistics by type of diagnosis of all users.
-   * future option: organisation subscription:
-      * organisation member - ability to produce statistic and follow on organisation level.
-      * able to view user list through organisation account.
-### **Private user**
-* Pages:
-    * Private data - fields.
-    * Reports and statistics.
-    * Payment.
-## _**4. Database structure**_
-* Users
-    * Types: admin, private (potential: organizational, member)
-    * User fields: 
-        * Admin: First name, last name, cell phone, address, email, password, date of birth.
-        * Private user: First name, last name, cell phone, address, email, occupation, date of birth, password, diagnosis (- get from Marcos the list of Learning Disabilities).
-    * Access authorization:
-        * Admin: can change user private information (except payment details).
-        * Private user: can change payment details (change other details only by admin).
-## _**5. Initial planning for the payment system for a private user**_
-* Free trial on a time basis - sending mail at the end and blocking in case of non-payment (active or frozen user).
-* subscription options: Monthly, quarterly, semi-annual and yearly 
-(Prices respectively - to receive from Marco)
+## _**Starting questions & challenges**_
+* Whether to train the machine in normal input or malicious input?
+  * Training the machine by both is Required.
+* Parameters standardization - what to define as a parameter?
+  * Figure out later on, as we get to analyse the training data. 
+
+## _**acquiring data set**_
+There are two options:
+1. Creating our own data set
+2. Acquiring made data set from information sources
