@@ -1,12 +1,12 @@
-Welcome to the N.T.T.D-with-M.L wiki!
+Welcome to N.T.T.D-with-M.L wiki!
 
-We are two 4th year student for software engineering
-* Yakir amor
-* miriam sade
+We are two 4th year software engineering students 
+* Yakir Amor
+* Miriam Sadeh
 
 ***
 
-this is our Finals Project.
+This is our Finals Project.
 
-in it we will try to build and train a machine to detect threats/attacks from the incoming internet traffic.
+In it we will build and train a machine to detect threats/attacks from the incoming internet traffic.
    
