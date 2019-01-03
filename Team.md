@@ -1,4 +1,4 @@
-### Summarize of our team meeting
+## _**Summarize of our team meeting**_
 # [[2.1.19]]
 * Research and Git update
 * Next meeting goals
