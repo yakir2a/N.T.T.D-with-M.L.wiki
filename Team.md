@@ -6,3 +6,5 @@
 * Research and Git update
 * Goals not yet achieved
 * next meeting goals
+# [[21.1.19]]
+* initial training and Git update
