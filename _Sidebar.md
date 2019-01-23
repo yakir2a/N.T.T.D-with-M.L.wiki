@@ -1,6 +1,5 @@
 * [[Home]]
-* [[Proposal Form]]
-* [[Alpha Form]]
+* [[Forms]]
 * [[Meetings]]
     * [Team & industrial handler](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/Team-&-industrial-handler)
         * [11.11.18 Initial discussion](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/11%5C11%5C18---Initial-discussion)
