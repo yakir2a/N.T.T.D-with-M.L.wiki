@@ -8,6 +8,6 @@
 * next meeting goals
 # [[21.1.19]]
 * initial training and Git update
-# [[24.1.19]]
+# [[24 .1.19]]
 * first test on initial training 
 * Update meeting with project advisor (click in order to [view](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/2.1.19))
