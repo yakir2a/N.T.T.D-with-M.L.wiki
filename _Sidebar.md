@@ -6,5 +6,6 @@
         * [2.1.19](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/2.1.19)
         * [[3.1.19]]
         * [[21.1.19]]
+        * [[24 .1.19]]
     * [Team & Project Advisor](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/Team-&-Project-Advisor)
         * [[24.1.19]]
