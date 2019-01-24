@@ -1,6 +1,6 @@
 ### Summarize of meeting
-# [Team & industrial handler](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/team-&-industrial-handler)
+# [Team & Industrial handler](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/team-&-industrial-handler)
 # [Team](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/Team)
-# [[Team & ]]
+# [[Team & Project advisor]]
 
 
