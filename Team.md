@@ -11,3 +11,6 @@
 # [[24 .1.19]]
 * first test on initial training 
 * Update meeting with project advisor (click in order to [view](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/2.1.19))
+# [[27.1.19]]
+* Prototype phase achieved
+ 
