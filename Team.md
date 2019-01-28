@@ -14,6 +14,6 @@
 # [[27.1.19]]
 * Prototype phase achieved
 # [[28.1.19]]
-* Model did not work as expected
+* Code bug detected and revealed - model did not work as expected
 
  
