@@ -17,6 +17,8 @@
 * Code bug detected and revealed - model did not work as expected
 # [[30.1.19]]
 * Checking on why our model did not work as expected
+# [[4.2.19]]
+* Trying different training - our model works properly!! 
 
 
  
