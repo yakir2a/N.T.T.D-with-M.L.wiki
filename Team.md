@@ -20,7 +20,7 @@
 # [[4.2.19]]
 * Trying different training - our model works properly!! 
 # [[14.2.19]]
-* Working on graph
+* Working on graphs
 
 
  
