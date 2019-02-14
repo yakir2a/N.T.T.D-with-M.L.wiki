@@ -19,6 +19,8 @@
 * Checking on why our model did not work as expected
 # [[4.2.19]]
 * Trying different training - our model works properly!! 
+# [[14.2.19]]
+* Working on graph
 
 
  
