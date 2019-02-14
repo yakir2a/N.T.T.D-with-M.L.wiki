@@ -21,6 +21,8 @@
 * Trying different training - our model works properly!! 
 # [[14.2.19]]
 * Working on graphs
+# [[15.2.19]]
+* Working on graphs and diagrams
 
 
  
