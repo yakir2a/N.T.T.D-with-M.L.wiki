@@ -25,6 +25,8 @@
 * Working on graphs and diagrams
 # [[27.3.19]]
 * Planning the next phases of our project
+# [[8.4.19]]
+* Digging into the next phases
 
 
  
