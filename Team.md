@@ -27,6 +27,8 @@
 * Planning the next phases of our project
 # [[8.4.19]]
 * Digging into the next phases
+# [[11.4.19]]
+* Meeting with Shimrit - network security professor
 
 
  
