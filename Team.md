@@ -29,6 +29,8 @@
 * Digging into the next phases
 # [[11.4.19]]
 * Meeting with Shimrit - network security professor
+# [[30.4.19]]
+* Working on building our data set based on Flow-Traces
 
 
  
