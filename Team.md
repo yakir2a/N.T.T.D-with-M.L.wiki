@@ -31,6 +31,8 @@
 * Meeting with Shimrit - network security professor
 # [[30.4.19]]
 * Working on building our data set based on Flow-Traces
+# [[6.5.19]]
+* Working on building our data set based on Flow-Traces
 
 
  
