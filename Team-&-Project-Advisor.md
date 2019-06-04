@@ -2,3 +2,5 @@
 # [[24.1.19]]
 * Progress update towards alpha phase
 * Requirements in general for the project
+# [[21.5.19]]
+* beta phase
