@@ -21,5 +21,9 @@
         * [[7.5.19]]
         * [[19.5.19]]
         * [[20.5.19]]
+        * [[3.6.19]]
+        * [[4.6.19]]
     * [Team & Project Advisor](https://github.com/yakir2a/N.T.T.D-with-M.L/wiki/Team-&-Project-Advisor)
         * [[24.1.19]]
+        * [[25.5.19
+        * [[4.6.19]]
