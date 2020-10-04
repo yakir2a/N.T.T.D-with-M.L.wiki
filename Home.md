@@ -13,8 +13,7 @@ In it we will build and train a machine to detect threats/attacks from the incom
 *****
 * [Proposal Form](https://onedrive.live.com/?authkey=%21AKw9RMzcdLdTOhE&cid=9DE04FCF703580A7&id=9DE04FCF703580A7%215420&parId=9DE04FCF703580A7%214435&o=OneUp)
 * [Alpha Form](https://onedrive.live.com/?authkey=%21AKw9RMzcdLdTOhE&cid=9DE04FCF703580A7&id=9DE04FCF703580A7%215421&parId=9DE04FCF703580A7%214463&o=OneUp)
-* [Beta Form](https://onedrive.live.com/?authkey=%21AKw9RMzcdLdTOhE&cid=9DE04FCF703580A7&id=9DE04FCF703580A7%214577&parId=9DE04FCF703580A7%214538&o=OneUp)
-* [Final Form]()
+* [Final Form](https://onedrive.live.com/?authkey=%21AKw9RMzcdLdTOhE&cid=9DE04FCF703580A7&id=9DE04FCF703580A7%215422&parId=9DE04FCF703580A7%214596&o=OneUp)
 * [Presentation](https://onedrive.live.com/?authkey=%21AKw9RMzcdLdTOhE&cid=9DE04FCF703580A7&id=9DE04FCF703580A7%214607&parId=9DE04FCF703580A7%214592&o=OneUp)
 * [Real time demo](https://onedrive.live.com/?cid=9de04fcf703580a7&id=9DE04FCF703580A7%214612&ithint=video,mp4&authkey=!ACE-werTHUS271g)
 
